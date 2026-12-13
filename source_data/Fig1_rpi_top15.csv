@@ -1,0 +1,16 @@
+rank,country,iso3,who_region,RPI
+1,Indonesia,IDN,Western Pacific Region,0.5424
+2,Sierra Leone,SLE,African Region,0.5281
+3,Tunisia,TUN,Eastern Mediterranean Region,0.4531
+4,Honduras,HND,Region of the Americas,0.4509
+5,Sudan,SDN,Eastern Mediterranean Region,0.4263
+6,Afghanistan,AFG,Eastern Mediterranean Region,0.3876
+7,Viet Nam,VNM,Western Pacific Region,0.3642
+8,Iraq,IRQ,Eastern Mediterranean Region,0.3595
+9,Malaysia,MYS,Western Pacific Region,0.3531
+10,Rwanda,RWA,African Region,0.3489
+11,Lebanon,LBN,Eastern Mediterranean Region,0.3477
+12,Nigeria,NGA,African Region,0.3469
+13,Chad,TCD,African Region,0.343
+14,Saudi Arabia,SAU,Eastern Mediterranean Region,0.3426
+15,Timor-Leste,TLS,South-East Asia Region,0.3385

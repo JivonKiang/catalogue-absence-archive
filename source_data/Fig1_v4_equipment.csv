@@ -1,0 +1,5 @@
+item,catalogued_mean,uncatalogued_mean,unit
+Hospital beds,3.52,2.24,per 1000
+Radiotherapy units,5.72,1.41,per million
+CT scanners,19.17,4.69,per million
+MRI units,11.9,1.95,per million

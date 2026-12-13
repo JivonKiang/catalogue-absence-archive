@@ -1,0 +1,186 @@
+country,correspondence_source,n_CI5plus_registries,n_CI5-XII_registries,last_CI5plus_contributing_year,has_ci5_any_master
+Algeria,CI5-XII,0,2,—,True
+Belgium,CI5-XII,0,1,—,True
+Benin,CI5-XII,0,1,—,True
+Brazil,CI5-XII,0,9,—,True
+Brunei Darussalam,CI5-XII,0,1,—,True
+Finland,CI5-XII,0,1,—,True
+Guadeloupe,CI5-XII,0,1,—,True
+Iran (Islamic Republic of),CI5-XII,0,2,—,True
+Kenya,CI5-XII,0,2,—,True
+Mauritius,CI5-XII,0,1,—,True
+Morocco,CI5-XII,0,1,—,True
+New Caledonia,CI5-XII,0,1,—,True
+Peru,CI5-XII,0,1,—,True
+Portugal,CI5-XII,0,1,—,True
+Russian Federation,CI5-XII,0,9,—,True
+Singapore,CI5-XII,0,4,—,True
+South Africa,CI5-XII,0,1,—,True
+Sweden,CI5-XII,0,1,—,True
+Trinidad and Tobago,CI5-XII,0,1,—,True
+Ukraine,CI5-XII,0,1,—,True
+Uruguay,CI5-XII,0,1,—,True
+Zimbabwe,CI5-XII,0,2,—,True
+Argentina,CI5plus+XII,1,2,2017,True
+Australia,CI5plus+XII,7,9,2017,True
+Austria,CI5plus+XII,3,4,2017,True
+Bahrain,CI5plus+XII,1,1,2017,True
+Belarus,CI5plus+XII,1,1,2017,True
+Canada,CI5plus+XII,1,10,2017,True
+Chile,CI5plus+XII,1,2,2017,True
+China,CI5plus+XII,8,157,2017,True
+Colombia,CI5plus+XII,4,4,2017,True
+Costa Rica,CI5plus+XII,1,1,2016,True
+Croatia,CI5plus+XII,1,1,2017,True
+Cyprus,CI5plus+XII,1,1,2017,True
+Czech Republic,CI5plus+XII,1,1,2017,True
+Denmark,CI5plus+XII,1,1,2017,True
+Ecuador,CI5plus+XII,1,3,2017,True
+Estonia,CI5plus+XII,1,1,2017,True
+France,CI5plus+XII,11,20,2017,True
+Germany,CI5plus+XII,4,9,2017,True
+Iceland,CI5plus+XII,1,1,2017,True
+India,CI5plus+XII,4,24,2017,True
+Ireland,CI5plus+XII,1,1,2017,True
+Israel,CI5plus+XII,2,3,2017,True
+Italy,CI5plus+XII,5,36,2017,True
+Japan,CI5plus+XII,2,8,2017,True
+Kuwait,CI5plus+XII,1,3,2017,True
+Latvia,CI5plus+XII,1,1,2017,True
+Lithuania,CI5plus+XII,1,1,2017,True
+Malta,CI5plus+XII,1,1,2017,True
+Netherlands,CI5plus+XII,1,1,2017,True
+New Zealand,CI5plus+XII,1,4,2017,True
+Norway,CI5plus+XII,1,1,2017,True
+Philippines,CI5plus+XII,1,1,2017,True
+Poland,CI5plus+XII,1,1,2017,True
+Puerto Rico,CI5plus+XII,2,2,2017,True
+Qatar,CI5plus+XII,1,1,2017,True
+Republic of Korea,CI5plus+XII,9,9,2017,True
+Saint Lucia,CI5plus+XII,1,1,2017,True
+Slovenia,CI5plus+XII,1,1,2017,True
+Spain,CI5plus+XII,8,11,2017,True
+Switzerland,CI5plus+XII,5,13,2017,True
+Thailand,CI5plus+XII,4,6,2017,True
+Turkey,CI5plus+XII,2,10,2017,True
+Uganda,CI5plus+XII,1,2,2017,True
+United Kingdom,CI5plus+XII,4,4,2017,True
+United States of America,CI5plus+XII,15,171,2017,True
+Afghanistan,none,0,0,—,False
+Albania,none,0,0,—,False
+Angola,none,0,0,—,False
+Armenia,none,0,0,—,False
+Azerbaijan,none,0,0,—,False
+Bahamas,none,0,0,—,False
+Bangladesh,none,0,0,—,False
+Barbados,none,0,0,—,False
+Belize,none,0,0,—,False
+Bhutan,none,0,0,—,False
+Bolivia (Plurinational State of),none,0,0,—,False
+Bosnia and Herzegovina,none,0,0,—,False
+Botswana,none,0,0,—,False
+Bulgaria,none,0,0,—,False
+Burkina Faso,none,0,0,—,False
+Burundi,none,0,0,—,False
+Cabo Verde,none,0,0,—,False
+Cambodia,none,0,0,—,False
+Cameroon,none,0,0,—,False
+Central African Republic,none,0,0,—,False
+Chad,none,0,0,—,False
+Comoros,none,0,0,—,False
+Congo,none,0,0,—,False
+Cuba,none,0,0,—,False
+Côte d’Ivoire,none,0,0,—,False
+Democratic People's Republic of Korea,none,0,0,—,False
+Democratic Republic of the Congo,none,0,0,—,False
+Djibouti,none,0,0,—,False
+Dominican Republic,none,0,0,—,False
+Egypt,none,0,0,—,False
+El Salvador,none,0,0,—,False
+Equatorial Guinea,none,0,0,—,False
+Eritrea,none,0,0,—,False
+Eswatini,none,0,0,—,False
+Ethiopia,none,0,0,—,False
+Fiji,none,0,0,—,False
+French Guiana,none,0,0,—,False
+French Polynesia,none,0,0,—,False
+Gabon,none,0,0,—,False
+Gambia,none,0,0,—,False
+Georgia,none,0,0,—,False
+Ghana,none,0,0,—,False
+Greece,none,0,0,—,False
+Guam,none,0,0,—,False
+Guatemala,none,0,0,—,False
+Guinea,none,0,0,—,False
+Guinea-Bissau,none,0,0,—,False
+Guyana,none,0,0,—,False
+Haiti,none,0,0,—,False
+Honduras,none,0,0,—,False
+Hungary,none,0,0,—,False
+Indonesia,none,0,0,—,False
+Iraq,none,0,0,—,False
+Jamaica,none,0,0,—,False
+Jordan,none,0,0,—,False
+Kazakhstan,none,0,0,—,False
+Kyrgyzstan,none,0,0,—,False
+Lao People's Democratic Republic,none,0,0,—,False
+Lebanon,none,0,0,—,False
+Lesotho,none,0,0,—,False
+Liberia,none,0,0,—,False
+Libya,none,0,0,—,False
+Luxembourg,none,0,0,—,False
+Madagascar,none,0,0,—,False
+Malawi,none,0,0,—,False
+Malaysia,none,0,0,—,False
+Maldives,none,0,0,—,False
+Mali,none,0,0,—,False
+Martinique,none,0,0,—,False
+Mauritania,none,0,0,—,False
+Mexico,none,0,0,—,False
+Mongolia,none,0,0,—,False
+Montenegro,none,0,0,—,False
+Mozambique,none,0,0,—,False
+Myanmar,none,0,0,—,False
+Namibia,none,0,0,—,False
+Nepal,none,0,0,—,False
+Nicaragua,none,0,0,—,False
+Niger,none,0,0,—,False
+Nigeria,none,0,0,—,False
+North Macedonia,none,0,0,—,False
+Oman,none,0,0,—,False
+Pakistan,none,0,0,—,False
+Panama,none,0,0,—,False
+Papua New Guinea,none,0,0,—,False
+Paraguay,none,0,0,—,False
+Republic of Moldova,none,0,0,—,False
+Romania,none,0,0,—,False
+Rwanda,none,0,0,—,False
+Réunion,none,0,0,—,False
+Samoa,none,0,0,—,False
+Sao Tome and Principe,none,0,0,—,False
+Saudi Arabia,none,0,0,—,False
+Senegal,none,0,0,—,False
+Serbia,none,0,0,—,False
+Sierra Leone,none,0,0,—,False
+Slovakia,none,0,0,—,False
+Solomon Islands,none,0,0,—,False
+Somalia,none,0,0,—,False
+South Sudan,none,0,0,—,False
+Sri Lanka,none,0,0,—,False
+State of Palestine,none,0,0,—,False
+Sudan,none,0,0,—,False
+Suriname,none,0,0,—,False
+Syrian Arab Republic,none,0,0,—,False
+Tajikistan,none,0,0,—,False
+Timor-Leste,none,0,0,—,False
+Togo,none,0,0,—,False
+Tunisia,none,0,0,—,False
+Turkmenistan,none,0,0,—,False
+United Arab Emirates,none,0,0,—,False
+United Republic of Tanzania,none,0,0,—,False
+Uzbekistan,none,0,0,—,False
+Vanuatu,none,0,0,—,False
+Venezuela (Bolivarian Republic of),none,0,0,—,False
+Viet Nam,none,0,0,—,False
+Yemen,none,0,0,—,False
+Zambia,none,0,0,—,False

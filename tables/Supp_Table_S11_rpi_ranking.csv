@@ -1,0 +1,70 @@
+rank,country,iso3,who_region,income_group,RPI,comp_B_burden,comp_R_revision,comp_H_system,comp_M_mortdata,cod_imputed,note
+1,Indonesia,IDN,Western Pacific Region,Upper middle income,0.5424,1.0,0.0449,0.9385,0.186,True,cause-of-death completeness imputed with WHO-region median
+2,Sierra Leone,SLE,African Region,Low income,0.5281,0.0127,1.0,0.9894,0.1105,True,cause-of-death completeness imputed with WHO-region median
+3,Tunisia,TUN,Eastern Mediterranean Region,Lower middle income,0.4531,0.0338,0.095,0.8582,0.8256,False,
+4,Honduras,HND,Region of the Americas,Lower middle income,0.4509,0.022,0.0013,0.7801,1.0,False,
+5,Sudan,SDN,Eastern Mediterranean Region,Low income,0.4263,0.0859,0.1674,0.9752,0.4767,True,cause-of-death completeness imputed with WHO-region median
+6,Afghanistan,AFG,Eastern Mediterranean Region,Low income,0.3876,0.0548,0.0519,0.9669,0.4767,True,cause-of-death completeness imputed with WHO-region median
+7,Viet Nam,VNM,Western Pacific Region,Upper middle income,0.3642,0.3738,0.0235,0.8735,0.186,True,cause-of-death completeness imputed with WHO-region median
+8,Iraq,IRQ,Eastern Mediterranean Region,Upper middle income,0.3595,0.0717,0.0798,0.8794,0.407,False,
+9,Malaysia,MYS,Western Pacific Region,Upper middle income,0.3531,0.1145,0.0035,0.7364,0.5581,False,
+10,Rwanda,RWA,African Region,Low income,0.3489,0.0256,0.2759,0.9835,0.1105,True,cause-of-death completeness imputed with WHO-region median
+11,Lebanon,LBN,Eastern Mediterranean Region,Lower middle income,0.3477,0.0368,0.1892,0.6879,0.4767,True,cause-of-death completeness imputed with WHO-region median
+12,Nigeria,NGA,African Region,Lower middle income,0.3469,0.3207,0.0,0.9563,0.1105,True,cause-of-death completeness imputed with WHO-region median
+13,Chad,TCD,African Region,Low income,0.343,0.0387,0.2276,0.9953,0.1105,True,cause-of-death completeness imputed with WHO-region median
+14,Saudi Arabia,SAU,Eastern Mediterranean Region,High income,0.3426,0.0513,0.0432,0.6017,0.6744,False,
+15,Timor-Leste,TLS,South-East Asia Region,Lower middle income,0.3385,0.0027,0.3269,0.9137,0.1105,True,cause-of-death completeness imputed with WHO-region median
+16,United Republic of Tanzania,TZA,African Region,Lower middle income,0.3369,0.0606,0.1931,0.9835,0.1105,True,cause-of-death completeness imputed with WHO-region median
+17,Niger,NER,African Region,Low income,0.3348,0.0336,0.1953,1.0,0.1105,True,cause-of-death completeness imputed with WHO-region median
+18,Gambia,GMB,African Region,Low income,0.3302,0.0034,0.2127,0.9941,0.1105,True,cause-of-death completeness imputed with WHO-region median
+19,United Arab Emirates,ARE,Eastern Mediterranean Region,High income,0.3288,0.0179,0.1691,0.6513,0.4767,False,
+20,Ethiopia,ETH,African Region,Low income,0.3259,0.1666,0.0405,0.9858,0.1105,True,cause-of-death completeness imputed with WHO-region median
+21,Egypt,EGY,Eastern Mediterranean Region,Lower middle income,0.3247,0.2893,0.0745,0.8652,0.0698,False,
+22,Dominican Republic,DOM,Region of the Americas,Upper middle income,0.3226,0.0438,0.0039,0.7541,0.4884,False,
+23,Jordan,JOR,Eastern Mediterranean Region,Upper middle income,0.3169,0.0204,0.1164,0.6194,0.5116,False,
+24,Botswana,BWA,African Region,Upper middle income,0.3141,0.0055,0.1866,0.9539,0.1105,True,cause-of-death completeness imputed with WHO-region median
+25,Samoa,WSM,Western Pacific Region,Upper middle income,0.3134,0.0,0.129,0.9385,0.186,True,cause-of-death completeness imputed with WHO-region median
+26,Myanmar,MMR,South-East Asia Region,Lower middle income,0.3034,0.1574,0.031,0.9149,0.1105,True,cause-of-death completeness imputed with WHO-region median
+27,Côte d’Ivoire,CIV,African Region,Lower middle income,0.3001,0.0424,0.0724,0.9752,0.1105,True,cause-of-death completeness imputed with WHO-region median
+28,Mozambique,MOZ,African Region,Low income,0.2973,0.0522,0.0323,0.9941,0.1105,True,cause-of-death completeness imputed with WHO-region median
+29,Malawi,MWI,African Region,Low income,0.2964,0.0484,0.0314,0.9953,0.1105,True,cause-of-death completeness imputed with WHO-region median
+30,Burkina Faso,BFA,African Region,Low income,0.2961,0.0281,0.0541,0.9917,0.1105,True,cause-of-death completeness imputed with WHO-region median
+31,Sri Lanka,LKA,South-East Asia Region,Upper middle income,0.2952,0.091,0.1094,0.87,0.1105,True,cause-of-death completeness imputed with WHO-region median
+32,Mali,MLI,African Region,Low income,0.2946,0.0288,0.0724,0.9669,0.1105,True,cause-of-death completeness imputed with WHO-region median
+33,Guinea,GIN,African Region,Lower middle income,0.2917,0.0238,0.041,0.9917,0.1105,True,cause-of-death completeness imputed with WHO-region median
+34,Ghana,GHA,African Region,Lower middle income,0.2904,0.0569,0.024,0.9704,0.1105,True,cause-of-death completeness imputed with WHO-region median
+35,Zambia,ZMB,African Region,Lower middle income,0.2878,0.0343,0.0205,0.9858,0.1105,True,cause-of-death completeness imputed with WHO-region median
+36,Congo,COG,African Region,Lower middle income,0.2836,0.0069,0.0715,0.9456,0.1105,True,cause-of-death completeness imputed with WHO-region median
+37,Eswatini,SWZ,African Region,Lower middle income,0.2794,0.0016,0.0671,0.9385,0.1105,True,cause-of-death completeness imputed with WHO-region median
+38,Mexico,MEX,Region of the Americas,Upper middle income,0.2793,0.4239,0.0135,0.6797,0.0,False,
+39,Suriname,SUR,Region of the Americas,Upper middle income,0.2727,0.0019,0.0065,0.8499,0.2326,False,
+40,Nepal,NPL,South-East Asia Region,Lower middle income,0.2707,0.051,0.0453,0.8759,0.1105,True,cause-of-death completeness imputed with WHO-region median
+41,Namibia,NAM,African Region,Lower middle income,0.2691,0.0082,0.0192,0.9385,0.1105,True,cause-of-death completeness imputed with WHO-region median
+42,Bhutan,BTN,South-East Asia Region,Lower middle income,0.2688,0.0007,0.0244,0.9397,0.1105,True,cause-of-death completeness imputed with WHO-region median
+43,Oman,OMN,Eastern Mediterranean Region,High income,0.2667,0.0079,0.0048,0.7518,0.3023,False,
+44,Guyana,GUY,Region of the Americas,High income,0.26,0.0022,0.0645,0.857,0.1163,False,
+45,Bolivia (Plurinational State of),BOL,Region of the Americas,Lower middle income,0.2599,0.0352,0.0288,0.8534,0.1221,True,cause-of-death completeness imputed with WHO-region median
+46,Jamaica,JAM,Region of the Americas,Upper middle income,0.2546,0.0153,0.0493,0.8842,0.0698,False,
+47,Kyrgyzstan,KGZ,European Region,Lower middle income,0.247,0.0181,0.0427,0.8227,0.1047,False,
+48,Barbados,BRB,Region of the Americas,High income,0.2444,0.0016,0.0109,0.721,0.2442,False,
+49,Kazakhstan,KAZ,European Region,Upper middle income,0.2388,0.0623,0.0985,0.643,0.1512,False,
+50,Bahamas,BHS,Region of the Americas,High income,0.2386,0.0017,0.0436,0.7813,0.1279,False,
+51,Fiji,FJI,Western Pacific Region,Upper middle income,0.2349,0.003,0.0205,0.9161,0.0,False,
+52,Panama,PAN,Region of the Americas,High income,0.2337,0.0192,0.0092,0.8132,0.093,False,
+53,El Salvador,SLV,Region of the Americas,Upper middle income,0.2305,0.0195,0.0078,0.8132,0.0814,False,
+54,Uzbekistan,UZB,European Region,Lower middle income,0.2232,0.0805,0.0004,0.7305,0.0814,False,
+55,Montenegro,MNE,European Region,Upper middle income,0.2069,0.0064,0.0767,0.6749,0.0698,False,
+56,Azerbaijan,AZE,European Region,Upper middle income,0.2036,0.0315,0.0911,0.6277,0.064,True,cause-of-death completeness imputed with WHO-region median
+57,Republic of Moldova,MDA,European Region,Upper middle income,0.2024,0.0233,0.0122,0.5414,0.2326,False,
+58,Serbia,SRB,European Region,Upper middle income,0.2004,0.079,0.0275,0.6253,0.0698,False,
+59,Bosnia and Herzegovina,BIH,European Region,Upper middle income,0.199,0.0312,0.007,0.6998,0.0581,False,
+60,Romania,ROU,European Region,High income,0.1977,0.2079,0.0166,0.5662,0.0,False,
+61,Luxembourg,LUX,European Region,High income,0.1869,0.0052,0.0898,0.6525,0.0,False,
+62,North Macedonia,MKD,European Region,Upper middle income,0.1814,0.0162,0.0523,0.6572,0.0,False,
+63,Hungary,HUN,European Region,High income,0.1809,0.1388,0.0044,0.5804,0.0,False,
+64,Paraguay,PRY,Region of the Americas,Upper middle income,0.1788,0.0269,0.0039,0.5449,0.1395,False,
+65,Mongolia,MNG,Western Pacific Region,Upper middle income,0.1672,0.0146,0.007,0.461,0.186,False,
+66,Slovakia,SVK,European Region,High income,0.1574,0.0656,0.0039,0.5603,0.0,False,
+67,Georgia,GEO,European Region,Upper middle income,0.1422,0.0332,0.0811,0.3381,0.1163,False,
+68,Bulgaria,BGR,European Region,High income,0.1391,0.0666,0.0039,0.4858,0.0,False,
+69,Cuba,CUB,Region of the Americas,Upper middle income,0.0286,0.1042,0.01,0.0,0.0,False,
